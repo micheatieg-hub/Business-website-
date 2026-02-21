@@ -1,0 +1,258 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tieg Digital Agency</title>
+  <style>
+    /* General Styles */
+    body, html {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f5f7fb;
+      scroll-behavior: smooth;
+    }/* Splash Screen */
+#splash {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #2563eb, #0f172a);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  animation: fadeOut 2s forwards;
+  animation-delay: 2s;
+}
+
+#splash img {
+  width: 150px;
+  height: 150px;
+  animation: scaleUp 2s ease-in-out;
+}
+
+@keyframes fadeOut {
+  to { opacity: 0; visibility: hidden; }
+}
+
+@keyframes scaleUp {
+  0% { transform: scale(0); }
+  100% { transform: scale(1); }
+}
+
+/* Navigation */
+nav {
+  background: #0f172a;
+  padding: 20px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #2563eb;
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 22px;
+  opacity: 0.9;
+}
+
+/* Sections */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+.features, .portfolio-items, .pricing {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.card, .portfolio-item, .pricing-card {
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+  text-align: center;
+}
+
+.card:hover, .portfolio-item:hover, .pricing-card:hover {
+  transform: translateY(-8px);
+}
+
+.card h3, .portfolio-item h3, .pricing-card h3 {
+  margin-top: 0;
+  font-size: 22px;
+}
+
+.cta {
+  background: #0f172a;
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+  margin-top: 60px;
+}
+
+.cta h2 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 14px 28px;
+  font-size: 18px;
+  background: #2563eb;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #1d4ed8;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.contact input, .contact textarea {
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+}
+
+.contact button {
+  padding: 14px;
+  font-size: 18px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 30px 20px;
+  background: #020617;
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+  </style>
+</head>
+<body>  <div id="splash">
+    <img src="https://via.placeholder.com/150?text=Tieg" alt="Tieg Logo" />
+  </div>  <nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#contact">Contact</a>
+  </nav>  <header id="home">
+    <h1>Tieg Digital Agency</h1>
+    <p>We craft modern websites and apps that get results</p>
+  </header>  <section class="container" id="services">
+    <h2>Our Services</h2>
+    <div class="features">
+      <div class="card">
+        <h3>Web Development</h3>
+        <p>Responsive, fast, and modern websites for your business.</p>
+      </div>
+      <div class="card">
+        <h3>Mobile Apps</h3>
+        <p>User-friendly apps for iOS and Android platforms.</p>
+      </div>
+      <div class="card">
+        <h3>UI/UX Design</h3>
+        <p>Designs that enhance user experience and engagement.</p>
+      </div>
+    </div>
+  </section>  <section class="container" id="portfolio">
+    <h2>Portfolio</h2>
+    <div class="portfolio-items">
+      <div class="portfolio-item"><img src="https://via.placeholder.com/400x250" alt="Project 1" /><h3>Project 1</h3></div>
+      <div class="portfolio-item"><img src="https://via.placeholder.com/400x250" alt="Project 2" /><h3>Project 2</h3></div>
+      <div class="portfolio-item"><img src="https://via.placeholder.com/400x250" alt="Project 3" /><h3>Project 3</h3></div>
+    </div>
+  </section>  <section class="container" id="pricing">
+    <h2>Pricing</h2>
+    <div class="pricing">
+      <div class="pricing-card">
+        <h3>Basic</h3>
+        <p class="price">$500</p>
+        <p>Single-page website package</p>
+        <a href="#contact" class="btn">Buy Now</a>
+      </div>
+      <div class="pricing-card">
+        <h3>Pro</h3>
+        <p class="price">$800</p>
+        <p>Website + extra features</p>
+        <a href="#contact" class="btn">Buy Now</a>
+      </div>
+      <div class="pricing-card">
+        <h3>Premium</h3>
+        <p class="price">$1200</p>
+        <p>Full custom solution</p>
+        <a href="#contact" class="btn">Buy Now</a>
+      </div>
+    </div>
+  </section>  <section class="contact container" id="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Email" required />
+      <textarea rows="5" placeholder="Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>  <section class="cta">
+    <h2>Ready to start your project?</h2>
+    <p>Let's build something amazing together!</p>
+    <a href="#contact" class="btn">Get Started</a>
+  </section>  <footer>
+    © 2026 Tieg Digital Agency. All rights reserved.
+  </footer>  <script>
+    // Remove splash after animation
+    window.addEventListener('load', () => {
+      const splash = document.getElementById('splash');
+      setTimeout(() => { splash.style.display = 'none'; }, 4000);
+    });
+  </script></body>
+</html>
